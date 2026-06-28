@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trilha Crescente</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Programacao dinamica</p>
+          <h1>Trilha Crescente</h1>
+          <p>
+            Escolha uma subsequencia de numeros mantendo a ordem original.
+            A pontuacao cresce quando cada novo numero escolhido e maior que o
+            anterior. A DP calcula a maior subsequencia crescente possivel.
+          </p>
+        </div>
+        <div class="scoreboard" aria-label="Resumo da rodada">
+          <div>
+            <span>Sua trilha</span>
+            <strong id="playerScore">0</strong>
+          </div>
+          <div>
+            <span>Otimo DP</span>
+            <strong id="optimalScore">?</strong>
+          </div>
+          <div>
+            <span>Status</span>
+            <strong id="statusScore">Jogando</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <aside class="panel controls-panel" aria-label="Controles do jogo">
+          <div class="length-control">
+            <label for="lengthInput">Tamanho da sequencia</label>
+            <div class="stepper">
+              <button type="button" id="decreaseLength" aria-label="Diminuir tamanho">-</button>
+              <input id="lengthInput" type="number" min="8" max="18" value="12">
+              <button type="button" id="increaseLength" aria-label="Aumentar tamanho">+</button>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="primary" id="checkSolution">Verificar</button>
+            <button type="button" id="showOptimal">Mostrar LIS</button>
+            <button type="button" id="newRound">Nova rodada</button>
+            <button type="button" id="clearSelection">Limpar</button>
+          </div>
+
+          <div class="result-box" id="resultBox">
+            Clique nos numeros em ordem para montar uma subsequencia crescente.
+          </div>
+        </aside>
+
+        <section class="sequence-area" aria-label="Sequencia disponivel">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Sequencia</p>
+              <h2>Monte sua melhor trilha</h2>
+            </div>
+            <div class="legend">
+              <span class="dot selected-dot"></span> escolhido
+              <span class="dot optimal-dot"></span> LIS
+            </div>
+          </div>
+
+          <div class="sequence-track" id="sequenceTrack"></div>
+
+          <div class="chosen-panel">
+            <p class="eyebrow">Sua subsequencia</p>
+            <div id="chosenSequence" class="chosen-sequence">Nenhum numero escolhido.</div>
+          </div>
+
+          <div class="dp-table-wrap">
+            <div class="section-header tight">
+              <div>
+                <p class="eyebrow">Tabela DP</p>
+                <h2>Comprimento terminando em cada posicao</h2>
+              </div>
+            </div>
+            <div id="dpTable" class="dp-table"></div>
+          </div>
+        </section>
+
+        <section class="panel algorithm-panel" aria-label="Detalhes do algoritmo">
+          <div class="section-header tight">
+            <div>
+              <p class="eyebrow">LIS iterativo</p>
+              <h2>Como a DP resolveu</h2>
+            </div>
+          </div>
+          <div class="dp-summary" id="dpSummary"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
