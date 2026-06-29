@@ -10,8 +10,8 @@
 <div align = "center">
 <table>
    <tr>
-      <td align="center"><a href="https://github.com/HauedyWS"><img src="./imagens/hauedy.jpeg" alt="hauedy" width="150"/><br /><sub><b>Hauedy Wegener Soares</b></sub></a><br/></td>
-      <td align="center"><a href="https://github.com/LeticiaResende23"><img src="./imagens/let.jpeg" alt="Leticia" width="150"/><br /><sub><b>Letícia Resende da Silva</b></sub></a><br /></td>
+      <td align="center"><a href="https://github.com/HauedyWS"><img src="./hauedy.jpeg" alt="hauedy" width="150"/><br /><sub><b>Hauedy Wegener Soares</b></sub></a><br/></td>
+      <td align="center"><a href="https://github.com/LeticiaResende23"><img src="./let.jpeg" alt="Leticia" width="150"/><br /><sub><b>Letícia Resende da Silva</b></sub></a><br /></td>
    </tr>
 </table>
 
@@ -37,7 +37,7 @@ Objetivo: permitir que o usuário visualize e pratique o funcionamento da LIS de
 - Ao clicar em `Mostrar LIS`, a aplicação seleciona automaticamente a solução ótima.
 - A tabela DP mostra o tamanho da melhor subsequência crescente terminando em cada posição.
 
-Por que isso é útil:
+Utilidade:
 - Ajuda a visualizar um problema clássico de programação dinâmica.
 - Mostra como respostas parciais são armazenadas e reutilizadas.
 - Facilita o entendimento do vetor `dp` e da reconstrução da resposta ótima.
@@ -80,32 +80,52 @@ Complexidade:
 <h3>Tela Principal</h3>
 
 <p align="center">
-   <img src="./imagens/tela-principal.png" alt="Tela principal da Trilha Crescente" width="600"/>
+   <img src="./tela_inicial1.png" alt="Tela principal da Trilha Crescente" width="600"/>
 </p>
-
-<h3>Selecionando uma subsequência</h3>
 
 <p align="center">
-   <img src="./imagens/selecionando-subsequencia.png" alt="Selecionando uma subsequência crescente" width="600"/>
+   <img src="./tela_inicial2.png" alt="Tela principal da Trilha Crescente" width="600"/>
 </p>
 
-<h3>Verificação da resposta</h3>
+
+<h3>Selecionando os números para montar a trilha</h3>
 
 <p align="center">
-   <img src="./imagens/verificacao.png" alt="Verificação da resposta do usuário" width="600"/>
+   <img src="./seleção.png" alt="Selecionando uma subsequência crescente" width="600"/>
 </p>
 
-<h3>Maior Subsequência Crescente encontrada</h3>
+<h3>Verificação da trilha</h3>
 
 <p align="center">
-   <img src="./imagens/lis-encontrada.png" alt="Maior subsequência crescente encontrada" width="600"/>
+   <img src="./verificar.png" alt="Verificação da resposta do usuário" width="600"/>
 </p>
 
-<h3>Tabela de Programação Dinâmica</h3>
+<h3>Mostrando LIS (trilha correta)</h3>
 
 <p align="center">
-   <img src="./imagens/tabela-dp.png" alt="Tabela DP da aplicação" width="600"/>
+   <img src="./mostrar_lis.png" alt="Maior subsequência crescente encontrada" width="600"/>
 </p>
+
+<h3>Limpar Seleção</h3>
+
+<p align="center">
+   <img src="./limpar1.png" alt="Tabela DP da aplicação" width="600"/>
+</p>
+
+<p align="center">
+   <img src="./limpar2.png" alt="Tabela DP da aplicação" width="600"/>
+</p>
+
+<h3>Nova Rodada</h3>
+
+<p align="center">
+   <img src="./nova_rodada1.png" alt="Tabela DP da aplicação" width="600"/>
+</p>
+
+<p align="center">
+   <img src="./nova_rodada2.png" alt="Tabela DP da aplicação" width="600"/>
+</p>
+
 
 ## Como rodar o projeto
 
@@ -158,4 +178,4 @@ A aplicação mostra:
 
 ## Apresentação
 
-[Vídeo de Apresentação](https://www.youtube.com/watch?v=)
+[Vídeo de Apresentação](https://www.youtube.com/watch?v=QbWqCUoIldY)
